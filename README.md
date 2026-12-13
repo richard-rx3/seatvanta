@@ -4,7 +4,7 @@
 
 [![Open SeatVanta](https://img.shields.io/badge/Open_SeatVanta-6C42CC?style=for-the-badge)](https://seatvanta.richierodrigo.chatgpt.site/)
 [![Sample quote](https://img.shields.io/badge/Try_a_quote-FFCA51?style=for-the-badge)](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1)
-[![Watch demo](https://img.shields.io/badge/15_second_demo-26223D?style=for-the-badge)](media/SeatVanta.mp4)
+[![Watch demo](https://img.shields.io/badge/48_second_demo-26223D?style=for-the-badge)](media/SeatVanta.mp4)
 
 </div>
 
