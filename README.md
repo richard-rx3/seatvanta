@@ -3,7 +3,7 @@
 <div align="center">
 
 [![Open SeatVanta](https://img.shields.io/badge/Open_SeatVanta-6C42CC?style=for-the-badge)](https://seatvanta.richierodrigo.chatgpt.site/)
-[![Sample quote](https://img.shields.io/badge/Try_a_quote-FFCA51?style=for-the-badge)](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1)
+[![Fictional comparison](https://img.shields.io/badge/Try_a_comparison-FFCA51?style=for-the-badge)](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1)
 [![Watch demo](https://img.shields.io/badge/48_second_demo-26223D?style=for-the-badge)](media/SeatVanta.mp4)
 
 </div>
@@ -14,13 +14,15 @@
 
 ## Try it with four tickets
 
-[Open the example in SeatVanta](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1) and change the ticket count. These prices are fictional.
+[Open the example in SeatVanta](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1) and change the ticket count. These prices are fictional. There are no ticket listings or reservations here.
 
 | Location | Per ticket | Group of four |
 | --- | ---: | ---: |
 | Section 111 · Row 18 · Seat 10 | $225 | $900 |
 | Section 341 · Row 8 · Seat 10 | $175 | $700 |
 | **Upgrade cost** | **$50** | **$200** |
+
+[Include $45 parking for the group in B](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&extraB=45&demo=1) and the difference becomes **$155**. Enter an $800 budget to see which choice fits. For the same group total, A would need to come down to **$186.25 per ticket**.
 
 ![Simulated views at the same zoom from the visitor sideline in Section 111 and the Vikings sideline in Section 341.](media/seat-comparison.jpg)
 
@@ -29,13 +31,15 @@
 - **Find a seat.** Paste `342 8 10` into the search box or explore 141 modeled sections. Switch between seated and standing views.
 - **Check the row.** Try `214 13` without a seat number. Compare both ends of the row and read the linked report about Seat 1.
 - **Compare your offers.** Clear the sample, enter prices including fees, and add any separate parking or group costs once per order.
-- **Share the decision.** Send a comparison image or link. Anyone with the link can read the prices and party size. Saved seats stay in your browser.
+- **Ask the seller.** Copy questions tailored to the row. Confirm any obstructions, seat locations, total fees and transfer terms before buying.
+- **Share the decision.** Send just the views by default. Tick the cost option to include prices, extras and ticket count. Your budget stays out of the image and link. Anyone with the link can read and change the included details.
+- **Pick two saved seats.** Choose which bookmarked views to compare. Bookmarks stay in this browser on this site.
 
 ## About the model
 
 SeatVanta is an independent simulation for the football layout. Seat positions, numbering, row lengths and sightlines are estimates. Reports apply to the locations described by their sources. Missing reports leave the view unverified. Confirm seat details, access needs and restrictions with the venue or seller before purchasing.
 
-[Official Vikings seating map](https://www.vikings.com/tickets/seating-map) · [Stadium accessibility](https://www.usbankstadium.com/plan-your-visit/accessibility) · [Contact RX3](https://richard-rx3-portfolio.richierodrigo.chatgpt.site/#contactme)
+[Minnesota Vikings homepage](https://www.vikings.com/) · [Stadium homepage](https://www.usbankstadium.com/) · [Contact RX3](https://richard-rx3-portfolio.richierodrigo.chatgpt.site/#contactme)
 
 ---
 
