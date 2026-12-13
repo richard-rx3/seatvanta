@@ -20,6 +20,10 @@
 
 From **Stadium view**, drag the helmet to a section to open its seat map. You can also tap a seat or use the **+** and **−** controls to move one row or seat at a time.
 
+### Take the demo offline
+
+[Download the Section 101 demo](https://raw.githubusercontent.com/richard-rx3/seatvanta/main/media/SeatVanta-Helmet.html) and open the saved HTML file in a browser. You can drag between 25 sample positions and see the angle change without a connection. The **Open stadium** link takes your selection into the full online app.
+
 ## Try it with four tickets
 
 [Open the example in SeatVanta](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1) and change the ticket count. These prices are fictional. There are no ticket listings or reservations here.
