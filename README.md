@@ -12,6 +12,14 @@
 
 **Would you spend $200 more to sit closer to the field?** SeatVanta lets you compare two estimated views at U.S. Bank Stadium and see what each choice costs your group. The first venue is home to Minnesota Vikings football in Minneapolis.
 
+## Drag the helmet to pick a seat
+
+[Open Section 101 at Row 19, Seat 13](https://seatvanta.rx3.us/#seat=101-19-13&view=block). Drag the helmet with your finger or mouse. Watch the row and seat numbers change, then release over a seat to see its estimated 3D view.
+
+[![Drag the helmet from Row 19 to Row 1 in Section 101 to preview the end zone from Seat 13.](media/drag-helmet.webp)](https://seatvanta.rx3.us/#seat=101-19-13&view=block)
+
+From **Stadium view**, drag the helmet to a section to open its seat map. You can also tap a seat or use the **+** and **−** controls to move one row or seat at a time.
+
 ## Try it with four tickets
 
 [Open the example in SeatVanta](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1) and change the ticket count. These prices are fictional. There are no ticket listings or reservations here.
