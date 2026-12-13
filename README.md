@@ -14,11 +14,12 @@
 
 ## Drag the helmet to pick a seat
 
-[Open Section 101 at Row 19, Seat 13](https://seatvanta.rx3.us/#seat=101-19-13&view=block). Drag the helmet with your finger or mouse. Watch the row and seat numbers change, then release over a seat to see its estimated 3D view.
+[Try Section 101, Row 19, Seat 13](https://seatvanta.rx3.us/#seat=101-19-13&view=block). Drag the helmet toward the field with your finger or mouse. Release it over a seat and check the row and seat number in the bubble. Tap **View from seat** when you’re ready to see the estimated 3D view.
 
-[![Drag the helmet from Row 19 to Row 1 in Section 101 to preview the end zone from Seat 13.](media/drag-helmet.webp)](https://seatvanta.rx3.us/#seat=101-19-13&view=block)
+[![The helmet moves from Row 19 to Row 1. A tap on View from seat opens the estimated view from Seat 13.](media/drag-helmet.webp)](https://seatvanta.rx3.us/#seat=101-19-13&view=block)
 
-From **Stadium view**, drag the helmet to a section to open its seat map. You can also tap a seat or use the **+** and **−** controls to move one row or seat at a time.
+- **Try another seat.** Drag again, tap a different seat, or use the **+** and **−** controls for small adjustments. Tap **×** to dismiss the bubble.
+- **Explore a different section.** In **Stadium view**, drop the helmet on a section and tap **Pick seats** to open its seat map.
 
 ### Take the demo offline
 
