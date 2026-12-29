@@ -1,9 +1,9 @@
-[![SeatVanta. Is the upgrade worth it? Explore U.S. Bank Stadium in 3D.](media/seatvanta-cover.jpg)](https://seatvanta.richierodrigo.chatgpt.site/)
+[![SeatVanta. Is the upgrade worth it? Explore U.S. Bank Stadium in 3D.](media/seatvanta-cover.jpg)](https://seatvanta.rx3.us/)
 
 <div align="center">
 
-[![Open SeatVanta](https://img.shields.io/badge/Open_SeatVanta-6C42CC?style=for-the-badge)](https://seatvanta.richierodrigo.chatgpt.site/)
-[![Fictional comparison](https://img.shields.io/badge/Try_a_comparison-FFCA51?style=for-the-badge)](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1)
+[![Open SeatVanta](https://img.shields.io/badge/Open_SeatVanta-6C42CC?style=for-the-badge)](https://seatvanta.rx3.us/)
+[![Fictional comparison](https://img.shields.io/badge/Try_a_comparison-FFCA51?style=for-the-badge)](https://seatvanta.rx3.us/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1)
 [![Watch demo](https://img.shields.io/badge/48_second_demo-26223D?style=for-the-badge)](media/SeatVanta.mp4)
 
 </div>
@@ -11,6 +11,13 @@
 # SeatVanta by RX3
 
 **Would you spend $200 more to sit closer to the field?** SeatVanta lets you compare two estimated views at U.S. Bank Stadium and see what each choice costs your group. The first venue is home to Minnesota Vikings football in Minneapolis.
+
+## What’s in 3.4
+
+- [Fan photos](https://seatvanta.rx3.us/#fans) include four licensed stadium examples. Their camera positions are undocumented. [Contribute a view](https://seatvanta.rx3.us/#contribute) for review. Exact-seat verification requires independent evidence.
+- [Section 327 sightlines](https://seatvanta.rx3.us/#fans=327) show how fans in Row E and Row 6 described the same section. The starting directory has ten reports across nine sections.
+- [Compare Row E and Row 6](https://seatvanta.rx3.us/#seat=327-E-11&view=seat&vs=327-6-11&mid0=1&mid1=1&crowd=seated) with the crowd off, sparse, seated or standing. The two views show estimated mid-row positions. The camera-equipment warning comes from a fan report. The simulation does not place that equipment.
+- **Start group vote** in Compare views to send friends a seven-day poll. One changeable vote per browser. Prices are optional and your personal budget stays private.
 
 ## Drag the helmet to pick a seat
 
@@ -27,7 +34,7 @@
 
 ## Try it with four tickets
 
-[Open the example in SeatVanta](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1) and change the ticket count. These prices are fictional. There are no ticket listings or reservations here.
+[Open the example in SeatVanta](https://seatvanta.rx3.us/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&demo=1) and change the ticket count. These prices are fictional. There are no ticket listings or reservations here.
 
 | Location | Per ticket | Group of four |
 | --- | ---: | ---: |
@@ -35,7 +42,7 @@
 | Section 341 · Row 8 · Seat 10 | $175 | $700 |
 | **Upgrade cost** | **$50** | **$200** |
 
-[Include $45 parking for the group in B](https://seatvanta.richierodrigo.chatgpt.site/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&extraB=45&demo=1) and the difference becomes **$155**. Enter an $800 budget to see which choice fits. For the same group total, A would need to come down to **$186.25 per ticket**.
+[Include $45 parking for the group in B](https://seatvanta.rx3.us/#seat=111-18-10&view=seat&vs=341-8-10&n=4&a=225&b=175&extraB=45&demo=1) and the difference becomes **$155**. Enter an $800 budget to see which choice fits. For the same group total, A would need to come down to **$186.25 per ticket**.
 
 ![Simulated views at the same zoom from the visitor sideline in Section 111 and the Vikings sideline in Section 341.](media/seat-comparison.jpg)
 
@@ -52,7 +59,7 @@
 
 SeatVanta is an independent simulation for the football layout. Seat positions, numbering, row lengths and sightlines are estimates. Reports apply to the locations described by their sources. Missing reports leave the view unverified. Confirm seat details, access needs and restrictions with the venue or seller before purchasing.
 
-[Minnesota Vikings homepage](https://www.vikings.com/) · [Stadium homepage](https://www.usbankstadium.com/) · [Contact RX3](https://richard-rx3-portfolio.richierodrigo.chatgpt.site/#contactme)
+[Minnesota Vikings homepage](https://www.vikings.com/) · [Stadium homepage](https://www.usbankstadium.com/) · [Contact RX3](https://portfolio.rx3.us/#contactme)
 
 ---
 
