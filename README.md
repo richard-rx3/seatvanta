@@ -12,6 +12,8 @@
 
 **Would you spend $200 more to sit closer to the field?** SeatVanta lets you compare two estimated views at U.S. Bank Stadium and see what each choice costs your group. The first venue is home to Minnesota Vikings football in Minneapolis.
 
+[Read the release notes](RELEASES.md)
+
 ## What’s in 3.4
 
 - [Fan photos](https://seatvanta.rx3.us/#fans) include four licensed stadium examples. Their camera positions are undocumented. [Contribute a view](https://seatvanta.rx3.us/#contribute) for review. Exact-seat verification requires independent evidence.
